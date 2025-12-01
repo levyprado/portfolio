@@ -1,31 +1,26 @@
-import { navLinks } from "@/lib/constants";
-import Link from "next/link";
+import { navLinks } from '@/lib/constants'
+import NavigationItem from '../ui/navigation-item'
 
 export default function Header() {
   return (
-    <header className="flex gap-4 justify-between items-end">
-      <div className="flex flex-col gap-3.5 justify-between">
-        <div className="flex flex-col">
-          <span className="text-xl font-medium">Levy Prado</span>
-          <span className="font-serif">Full-Stack Developer</span>
+    <header className='flex items-end justify-between gap-4'>
+      <div className='flex flex-col justify-between gap-3.5'>
+        <div className='flex flex-col'>
+          <span className='text-xl font-medium md:text-2xl'>Levy Prado</span>
+          <span className='font-serif md:text-lg'>Full-Stack Developer</span>
         </div>
 
         <nav>
-          <ul className="flex items-center font-serif gap-6 text-accent">
+          <ul className='flex items-center gap-6 font-serif text-accent'>
             {navLinks.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className="transition-colors hover:text-foreground"
-                >
-                  {link.label}
-                </Link>
+              <li key={link.label}>
+                <NavigationItem href={link.href}>{link.label}</NavigationItem>
               </li>
             ))}
           </ul>
         </nav>
       </div>
-      <div className="hidden xs:block bg-accent shrink-0 rounded-full size-22"></div>
+      <div className='hidden size-22 shrink-0 rounded-full bg-accent xs:block'></div>
     </header>
-  );
+  )
 }
