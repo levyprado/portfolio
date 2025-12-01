@@ -1,6 +1,7 @@
 import { CaretRightIcon } from '@phosphor-icons/react/dist/ssr'
 import { Route } from 'next'
 import Image from 'next/image'
+import AnimatedSection from '../ui/animated-section'
 import Button from '../ui/button'
 
 interface ProjectCardProps {
@@ -17,7 +18,7 @@ export default function ProjectCard({
   linkHref,
 }: ProjectCardProps) {
   return (
-    <section className='flex flex-col gap-6'>
+    <AnimatedSection threshold={0.35} className='flex flex-col gap-6'>
       <div className='flex gap-4'>
         <div className='flex flex-col items-center gap-4'>
           <div className='size-10 shrink-0 rounded-full bg-accent'></div>
@@ -45,6 +46,6 @@ export default function ProjectCard({
         View project
         <CaretRightIcon size={16} weight='regular' />
       </Button>
-    </section>
+    </AnimatedSection>
   )
 }
