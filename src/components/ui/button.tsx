@@ -1,0 +1,23 @@
+import { cn } from '@/lib/utils'
+import { RouteType } from 'next/dist/lib/load-custom-routes'
+import Link, { LinkProps } from 'next/link'
+
+export default function Button({
+  href,
+  children,
+  className,
+  ...props
+}: LinkProps<RouteType>) {
+  return (
+    <Link
+      href={href}
+      className={cn(
+        'inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border bg-background px-6 py-2 font-serif text-accent transition-colors hover:bg-secondary hover:text-foreground',
+        className,
+      )}
+      {...props}
+    >
+      {children}
+    </Link>
+  )
+}
