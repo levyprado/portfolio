@@ -27,7 +27,7 @@ export const projects = [
   {
     title: 'Benta 925',
     description:
-      'A ecommerce and management platform built on demand for a jewelry business.',
+      'An ecommerce and management platform built on demand for a jewelry business.',
     stack: ['Node.js', 'Express', 'TypeScript', 'React', 'Tanstack Router'],
     linkHref: '/' as const,
   },
