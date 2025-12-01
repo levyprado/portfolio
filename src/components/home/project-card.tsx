@@ -1,14 +1,13 @@
 import { CaretRightIcon } from '@phosphor-icons/react/dist/ssr'
-import { RouteType } from 'next/dist/lib/load-custom-routes'
+import { Route } from 'next'
 import Image from 'next/image'
-import { LinkProps } from 'next/link'
 import Button from '../ui/button'
 
 interface ProjectCardProps {
   title: string
   description: string
   imageSrc?: string
-  linkHref: LinkProps<RouteType>['href']
+  linkHref: Route
 }
 
 export default function ProjectCard({
