@@ -29,7 +29,9 @@
   --color-border: var(--border);
 
   --font-sans: var(--font-inter);
-  --font-mono: var(--font-ovo);
+  --font-serif: var(--font-ovo);
+
+  --breakpoint-xs: 29.6875rem /* 475px */;
 }
 
 @layer base {
