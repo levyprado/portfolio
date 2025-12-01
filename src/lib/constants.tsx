@@ -12,7 +12,7 @@ export const navLinks = [
     label: 'Work',
   },
   {
-    href: '/' as const,
+    href: '/contact' as const,
     label: 'Contact',
   },
 ]
