@@ -1,9 +1,17 @@
-import Header from "@/components/layout/header";
+import FeaturedProjects from '@/components/home/featured-projects'
+import Hero from '@/components/home/hero'
+import Container from '@/components/layout/container'
+import Header from '@/components/layout/header'
 
 export default function HomePage() {
   return (
-    <div className="px-5 py-10 max-w-[600px] mx-auto md:pt-14 md:px-0">
+    <Container>
       <Header />
-    </div>
-  );
+
+      <main className='flex flex-col gap-16'>
+        <Hero />
+        <FeaturedProjects />
+      </main>
+    </Container>
+  )
 }
