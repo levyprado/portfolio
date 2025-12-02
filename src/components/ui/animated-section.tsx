@@ -31,7 +31,10 @@ export default function AnimatedSection({
   }, [threshold])
 
   return (
-    <section ref={ref} className={cn('opacity-0', className)}>
+    <section
+      ref={ref}
+      className={cn('flex flex-col gap-6 opacity-0', className)}
+    >
       {children}
     </section>
   )
