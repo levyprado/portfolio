@@ -8,7 +8,7 @@ export default function Hero() {
       <Heading>
         I&apos;m Levy and I build scalable and engaging web applications.
       </Heading>
-      <Button href='/'>Get in touch</Button>
+      <Button href='/contact'>Get in touch</Button>
     </Section>
   )
 }
