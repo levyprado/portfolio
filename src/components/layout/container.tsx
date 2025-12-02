@@ -7,7 +7,7 @@ export default function Container({
   return (
     <div
       className={cn(
-        'mx-auto flex max-w-[650px] animate-slide-up flex-col gap-16 px-5 py-10 md:px-0 md:pt-14',
+        'mx-auto flex max-w-[650px] animate-slide-up flex-col gap-16 px-5 py-10 md:px-0 md:pt-20',
         className,
       )}
     >
