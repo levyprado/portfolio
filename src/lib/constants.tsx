@@ -46,3 +46,22 @@ export const projects = [
     linkHref: '/' as const,
   },
 ]
+
+export const techStack = [
+  'TypeScript',
+  'React',
+  'Next.js',
+  'TanStack Query',
+  'TanStack Router',
+  'Node.js',
+  'Bun',
+  'Hono',
+  'PostgreSQL',
+  'Drizzle',
+  'Prisma',
+  'Tailwind',
+  'Express',
+  'MySQL',
+  'Motion',
+  'Python',
+]
