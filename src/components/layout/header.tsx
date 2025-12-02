@@ -3,7 +3,7 @@ import NavigationItem from '../ui/navigation-item'
 
 export default function Header() {
   return (
-    <header className='flex animate-slide-up items-end justify-between gap-4'>
+    <header className='flex items-end justify-between gap-4'>
       <div className='flex flex-col justify-between gap-3.5'>
         <div className='flex flex-col'>
           <span className='text-xl font-medium md:text-2xl'>Levy Prado</span>
