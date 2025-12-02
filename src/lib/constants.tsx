@@ -1,35 +1,49 @@
-export const navLinks = [
+import type { Route } from 'next'
+
+export type NavLink = {
+  href: Route
+  label: string
+}
+
+export const navLinks: NavLink[] = [
   {
-    href: '/' as const,
+    href: '/',
     label: 'Home',
   },
   {
-    href: '/about' as const,
+    href: '/about',
     label: 'About',
   },
   {
-    href: '/work' as const,
+    href: '/work',
     label: 'Work',
   },
   {
-    href: '/contact' as const,
+    href: '/contact',
     label: 'Contact',
   },
 ]
 
-export const projects = [
+export type Project = {
+  title: string
+  description: string
+  stack: string[]
+  linkHref: Route
+}
+
+export const projects: Project[] = [
   {
     title: 'Z - Social Media',
     description: 'A social media application inspired by X.',
     stack: ['Tanstack Router', 'TypeScript', 'Better Auth', 'Tanstack Query'],
-    linkHref: '/' as const,
+    linkHref: '/',
   },
   {
     title: 'Benta 925',
     description:
       'An ecommerce and management platform built on demand for a jewelry business.',
     stack: ['Node.js', 'Express', 'TypeScript', 'React', 'Tanstack Router'],
-    linkHref: '/' as const,
+    linkHref: '/',
   },
   {
     title: 'Bugless',
@@ -43,7 +57,7 @@ export const projects = [
       'Next.js',
       'Motion',
     ],
-    linkHref: '/' as const,
+    linkHref: '/',
   },
 ]
 
