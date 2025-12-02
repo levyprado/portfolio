@@ -20,8 +20,7 @@ export default function Heading({
         className,
       )}
     >
-      {children}
-      {highlight && <span className='text-secondary'>{highlight}</span>}
+      {children} {highlight && <span className='text-accent'>{highlight}</span>}
     </Tag>
   )
 }

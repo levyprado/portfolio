@@ -12,7 +12,7 @@ export default function Button({
     <Link
       href={href}
       className={cn(
-        'inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border bg-background px-6 py-2 font-serif text-accent transition-colors hover:bg-secondary hover:text-foreground',
+        'inline-flex cursor-pointer items-center justify-center gap-2 rounded-xl border bg-background px-6 py-2 font-serif text-accent transition-colors hover:bg-secondary hover:text-foreground has-[>svg]:px-4 [&_svg]:pointer-events-none [&_svg]:shrink-0',
         className,
       )}
       {...props}
