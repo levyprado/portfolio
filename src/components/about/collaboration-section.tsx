@@ -1,17 +1,18 @@
 import AnimatedSection from '@/components/ui/animated-section'
 import Button from '@/components/ui/button'
 import { DownloadSimpleIcon } from '@phosphor-icons/react/dist/ssr'
+import SectionDescription from '../ui/section-description'
+import SectionTitle from '../ui/section-title'
 
 export default function CollaborationSection() {
   return (
     <AnimatedSection>
-      <h3 className='text-2xl font-medium md:text-3xl'>
-        Let&apos;s build something great together
-      </h3>
-      <p className='font-serif text-lg leading-relaxed text-accent'>
+      <SectionTitle>Let&apos;s build something great together</SectionTitle>
+      <SectionDescription>
         I speak Portuguese and English fluently, work in -03 timezone, and
         usually code when most people are sleeping.
-      </p>
+      </SectionDescription>
+
       <div className='flex gap-4'>
         <Button href='/'>
           Download résumé
