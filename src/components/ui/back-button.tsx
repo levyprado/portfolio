@@ -7,7 +7,7 @@ export default function BackButton() {
       href='/'
       className='inline-flex cursor-pointer items-center justify-center gap-2 font-serif text-lg text-accent transition-colors hover:text-foreground'
     >
-      <CaretLeftIcon size={20} weight='bold' />
+      <CaretLeftIcon size={18} weight='regular' />
       Go back /
     </Link>
   )
