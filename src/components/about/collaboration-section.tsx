@@ -13,7 +13,7 @@ export default function CollaborationSection() {
         usually code when most people are sleeping.
       </SectionDescription>
 
-      <div className='flex gap-4'>
+      <div className='flex flex-col gap-4 md:flex-row'>
         <Button href='/'>
           Download résumé
           <DownloadSimpleIcon size={20} weight='regular' />
