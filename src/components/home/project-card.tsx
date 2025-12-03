@@ -1,48 +1,42 @@
+import { Project } from '@/lib/constants'
 import { CaretRightIcon } from '@phosphor-icons/react/dist/ssr'
-import { Route } from 'next'
-import Image from 'next/image'
 import AnimatedSection from '../ui/animated-section'
 import Button from '../ui/button'
 
 interface ProjectCardProps {
-  title: string
-  description: string
-  imageSrc?: string
-  linkHref: Route
+  project: Project
 }
 
-export default function ProjectCard({
-  title,
-  description,
-  imageSrc,
-  linkHref,
-}: ProjectCardProps) {
+export default function ProjectCard({ project }: ProjectCardProps) {
   return (
-    <AnimatedSection threshold={0.35}>
-      <div className='flex gap-4'>
-        <div className='flex flex-col items-center gap-4'>
-          <div className='size-10 shrink-0 rounded-full bg-accent'></div>
-          <div className='h-full w-0.5 grow bg-border' />
+    <AnimatedSection threshold={0.2}>
+      <div className='flex w-full flex-col gap-4'>
+        <div className='space-y-2'>
+          <h3 className='text-2xl font-medium text-balance'>{project.title}</h3>
+          <p className='font-serif text-lg text-pretty text-accent'>
+            {project.tagline}
+          </p>
         </div>
-        <div className='flex w-full flex-col gap-4'>
-          <div className='space-y-2'>
-            <h3 className='text-2xl font-medium text-balance'>{title}</h3>
-            <p className='font-serif text-lg text-pretty text-accent'>
-              {description}
-            </p>
-          </div>
-          <div className='aspect-video w-full overflow-hidden rounded-xl bg-secondary'>
-            {imageSrc && (
-              <Image
-                src={imageSrc}
-                alt={title}
-                className='h-full w-full object-cover'
-              />
-            )}
-          </div>
+        <div className='aspect-[9/16.8] w-full overflow-hidden rounded-xl bg-secondary md:aspect-16/10'>
+          <video
+            src={project.gifPreview.desktop}
+            autoPlay
+            loop
+            muted
+            playsInline
+            className='hidden size-full object-cover md:block'
+          />
+          <video
+            src={project.gifPreview.mobile}
+            autoPlay
+            loop
+            muted
+            playsInline
+            className='size-full object-cover object-top md:hidden'
+          />
         </div>
       </div>
-      <Button href={linkHref}>
+      <Button href={project.detailsHref}>
         View project
         <CaretRightIcon size={16} weight='regular' />
       </Button>
