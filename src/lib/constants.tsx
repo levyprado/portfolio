@@ -15,49 +15,215 @@ export const navLinks: NavLink[] = [
     label: 'About',
   },
   {
-    href: '/work',
-    label: 'Work',
-  },
-  {
     href: '/contact',
     label: 'Contact',
   },
 ]
 
-export type Project = {
+type ProjectLink = {
+  label: string
+  href: string
+  type: 'github' | 'live'
+}
+
+type ProjectHighlight = {
   title: string
   description: string
+}
+
+type ProjectChallenge = {
+  problem: string
+  solution: string
+}
+
+export type Project = {
+  // Basic
+  id: string
+  title: string
+  tagline: string
+
+  // Media
+  thumbnail: string
+  gifPreview: {
+    mobile: string
+    desktop: string
+  }
+  detailedImages: string[]
+
+  // Tech details
   stack: string[]
-  linkHref: Route
+  category?: string
+
+  // Links
+  detailsHref: Route
+  links: ProjectLink[]
+
+  // Status
+  status: 'live' | 'in-progress' | 'archived'
+  year?: string
+  duration?: string
+
+  // Detailed
+  detailed?: {
+    overview: string
+    role?: string
+    team?: string
+    highlights: ProjectHighlight[]
+    challenges?: ProjectChallenge[]
+    outcomes?: string[]
+  }
 }
 
 export const projects: Project[] = [
   {
+    id: 'z',
     title: 'Z - Social Media',
-    description: 'A social media application inspired by X.',
+    tagline: 'A social media application inspired by X.',
+    thumbnail: '/images/z-img.webp',
+    gifPreview: {
+      desktop: '/videos/z-demo-desktop.webm',
+      mobile: '/videos/z-demo-mobile.webm',
+    },
+    detailedImages: [''],
     stack: ['Tanstack Router', 'TypeScript', 'Better Auth', 'Tanstack Query'],
-    linkHref: '/',
+    category: 'Web Application',
+    detailsHref: '/',
+    links: [
+      {
+        label: 'Live',
+        href: 'https://z-social-media.com',
+        type: 'live',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://z-social-media.com',
+        type: 'github',
+      },
+    ],
+    status: 'live',
+    year: '2024',
+    duration: '3 months',
+    detailed: {
+      overview: '',
+      role: 'Full-Stack Developer & Designer',
+      team: 'Solo Project',
+      highlights: [
+        {
+          title: 'Real-time Everything',
+          description: '',
+        },
+      ],
+      challenges: [
+        {
+          problem: '',
+          solution: '',
+        },
+      ],
+      outcomes: [''],
+    },
   },
   {
+    id: 'benta925',
     title: 'Benta 925',
-    description:
+    tagline:
       'An ecommerce and management platform built on demand for a jewelry business.',
+    thumbnail: '/images/benta925-img.webp',
+    gifPreview: {
+      desktop: '/videos/benta925-demo-desktop.webm',
+      mobile: '/videos/benta925-demo-mobile.webm',
+    },
+    detailedImages: [''],
     stack: ['Node.js', 'Express', 'TypeScript', 'React', 'Tanstack Router'],
-    linkHref: '/',
+    category: 'Web Application',
+    detailsHref: '/',
+    links: [
+      {
+        label: 'Live',
+        href: 'https://z-social-media.com',
+        type: 'live',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://z-social-media.com',
+        type: 'github',
+      },
+    ],
+    status: 'live',
+    year: '2024',
+    duration: '3 months',
+    detailed: {
+      overview: '',
+      role: 'Full-Stack Developer & Designer',
+      team: 'Solo Project',
+      highlights: [
+        {
+          title: 'Real-time Everything',
+          description: '',
+        },
+      ],
+      challenges: [
+        {
+          problem: '',
+          solution: '',
+        },
+      ],
+      outcomes: [''],
+    },
   },
   {
+    id: 'bugless',
     title: 'Bugless',
-    description:
+    tagline:
       'An AI Agent that handles code review, refactoring and GitHub PR reviews. Available as CLI and GitHub app.',
+    thumbnail: '/images/bugless-img.webp',
+    gifPreview: {
+      desktop: '/videos/bugless-demo-desktop.webm',
+      mobile: '/videos/bugless-demo-mobile.webm',
+    },
+    detailedImages: [''],
     stack: [
-      'Node.js',
+      '1ode.js',
       'Express',
       'Gemini API',
       'TypeScript',
       'Next.js',
       'Motion',
     ],
-    linkHref: '/',
+    category: 'Web Application',
+    detailsHref: '/',
+    links: [
+      {
+        label: 'Live',
+        href: 'https://z-social-media.com',
+        type: 'live',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://z-social-media.com',
+        type: 'github',
+      },
+    ],
+    status: 'live',
+    year: '2024',
+    duration: '3 months',
+    detailed: {
+      overview: '',
+      role: 'Full-Stack Developer & Designer',
+      team: 'Solo Project',
+      highlights: [
+        {
+          title: 'Real-time Everything',
+          description: '',
+        },
+      ],
+      challenges: [
+        {
+          problem: '',
+          solution: '',
+        },
+      ],
+      outcomes: [''],
+    },
   },
 ]
 
