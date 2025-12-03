@@ -3,13 +3,12 @@ import Container from '@/components/layout/container'
 import BackButton from '@/components/ui/back-button'
 import Heading from '@/components/ui/heading'
 import Section from '@/components/ui/section'
-import SectionDescription from '@/components/ui/section-description'
 import SectionTitle from '@/components/ui/section-title'
 import { socials } from '@/lib/constants'
 
 export default function ContactPage() {
   return (
-    <Container>
+    <Container className='flex-1'>
       <header>
         <BackButton />
       </header>
@@ -20,12 +19,7 @@ export default function ContactPage() {
 
       <main>
         <Section>
-          <div className='flex flex-col gap-2'>
-            <SectionTitle>Reach out directly</SectionTitle>
-            <SectionDescription>
-              The fastest way to get in touch — I read everything.
-            </SectionDescription>
-          </div>
+          <SectionTitle>Reach out directly</SectionTitle>
 
           <ul className='grid gap-4'>
             {socials.map((social) => (
