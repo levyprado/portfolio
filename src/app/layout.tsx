@@ -27,7 +27,7 @@ export default function RootLayout({
   return (
     <html lang='en'>
       <body
-        className={`${inter.variable} ${ovo.variable} min-h-dvh antialiased`}
+        className={`${inter.variable} ${ovo.variable} flex min-h-dvh flex-col antialiased`}
       >
         {children}
         <Footer />
