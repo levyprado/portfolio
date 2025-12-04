@@ -13,13 +13,13 @@ export default function ContactPage() {
         <BackButton />
       </header>
 
-      <Heading highlight='I usually reply within a few hours.'>
-        Let&apos;s talk.
+      <Heading highlight='Send me a message.'>
+        Let&apos;s work together.
       </Heading>
 
       <main>
         <Section>
-          <SectionTitle>Reach out directly</SectionTitle>
+          <SectionTitle>I usually reply within a few hours</SectionTitle>
 
           <ul className='grid gap-4'>
             {socials.map((social) => (
