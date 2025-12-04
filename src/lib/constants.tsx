@@ -57,14 +57,14 @@ export const projects: Project[] = [
     description:
       'Z is a full-stack social media platform built from scratch to explore modern web technologies and real-time communication patterns. The project focuses on delivering a smooth, responsive user experience with features like instant notifications, optimistic UI updates, and seamless content discovery.',
     gifPreview: {
-      desktop: '/videos/z-demo-desktop.webm',
-      mobile: '/videos/z-demo-mobile.webm',
+      desktop: '/projects/z/videos/desktop.webm',
+      mobile: '/projects/z/videos/mobile.webm',
     },
     detailedImages: [
-      '/images/z-demo-desktop-1.png',
-      '/images/z-demo-desktop-2.png',
-      '/images/z-demo-desktop-3.png',
-      '/images/z-demo-desktop-4.png',
+      '/projects/z/images/screenshot-1.png',
+      '/projects/z/images/screenshot-2.png',
+      '/projects/z/images/screenshot-3.png',
+      '/projects/z/images/screenshot-4.png',
     ],
     stack: ['Tanstack Router', 'TypeScript', 'Better Auth', 'Tanstack Query'],
     detailsHref: '/work/z',
@@ -89,14 +89,14 @@ export const projects: Project[] = [
     description:
       'Benta 925 is a custom-built e-commerce platform designed specifically for a jewelry business. The project required both a customer-facing storefront and a comprehensive admin dashboard for inventory management, order processing, and analytics.',
     gifPreview: {
-      desktop: '/videos/benta925-demo-desktop.webm',
-      mobile: '/videos/benta925-demo-mobile.webm',
+      desktop: '/projects/benta925/videos/desktop.webm',
+      mobile: '/projects/benta925/videos/mobile.webm',
     },
     detailedImages: [
-      '/images/z-demo-desktop-1.png',
-      '/images/z-demo-desktop-2.png',
-      '/images/z-demo-desktop-3.png',
-      '/images/z-demo-desktop-4.png',
+      '/projects/benta925/images/screenshot-1.png',
+      '/projects/benta925/images/screenshot-2.png',
+      '/projects/benta925/images/screenshot-3.png',
+      '/projects/benta925/images/screenshot-4.png',
     ],
     stack: ['Node.js', 'Express', 'TypeScript', 'React', 'Tanstack Router'],
     detailsHref: '/work/benta925',
@@ -120,14 +120,14 @@ export const projects: Project[] = [
     description:
       'Bugless is an AI-powered development tool built during the Borderless Coding hackathon. It automates code review processes by analyzing pull requests, suggesting improvements, and identifying potential bugs. The tool is available both as a CLI and GitHub App for seamless integration into existing workflows.',
     gifPreview: {
-      desktop: '/videos/bugless-demo-desktop.webm',
-      mobile: '/videos/bugless-demo-mobile.webm',
+      desktop: '/projects/bugless/videos/desktop.webm',
+      mobile: '/projects/bugless/videos/mobile.webm',
     },
     detailedImages: [
-      '/images/z-demo-desktop-1.png',
-      '/images/z-demo-desktop-2.png',
-      '/images/z-demo-desktop-3.png',
-      '/images/z-demo-desktop-4.png',
+      '/projects/bugless/images/screenshot-1.png',
+      '/projects/bugless/images/screenshot-2.png',
+      '/projects/bugless/images/screenshot-3.png',
+      '/projects/bugless/images/screenshot-4.png',
     ],
     stack: [
       'Node.js',
