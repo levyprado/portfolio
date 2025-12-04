@@ -9,8 +9,8 @@ export default function CollaborationSection() {
     <AnimatedSection>
       <SectionTitle>Let&apos;s build something great together</SectionTitle>
       <SectionDescription>
-        I speak Portuguese and English fluently, work in -03 timezone, and
-        usually code when most people are sleeping.
+        Fluent in Portuguese and English, -03 timezone, and usually coding while
+        the world sleeps.
       </SectionDescription>
 
       <div className='flex flex-col gap-4 md:flex-row'>
@@ -20,6 +20,10 @@ export default function CollaborationSection() {
         </Button>
         <Button href='/contact'>Get in touch</Button>
       </div>
+
+      <span className='font-serif'>
+        P.S. Currently available for remote full-time work.
+      </span>
     </AnimatedSection>
   )
 }
