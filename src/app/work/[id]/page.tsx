@@ -7,6 +7,7 @@ import Heading from '@/components/ui/heading'
 import Section from '@/components/ui/section'
 import SectionDescription from '@/components/ui/section-description'
 import SectionTitle from '@/components/ui/section-title'
+import VideoPreview from '@/components/ui/video-preview'
 import { projects } from '@/lib/constants'
 import {
   ArrowSquareOutIcon,
@@ -48,24 +49,10 @@ export default async function WorkPage({
             </p>
           </div>
 
-          <div className='aspect-[9/16.8] w-full overflow-hidden rounded-xl bg-secondary md:aspect-16/10'>
-            <video
-              src={project.gifPreview.desktop}
-              autoPlay
-              loop
-              muted
-              playsInline
-              className='hidden size-full object-cover md:block'
-            />
-            <video
-              src={project.gifPreview.mobile}
-              autoPlay
-              loop
-              muted
-              playsInline
-              className='size-full object-cover object-top md:hidden'
-            />
-          </div>
+          <VideoPreview
+            srcMobile={project.gifPreview.mobile}
+            srcDesktop={project.gifPreview.desktop}
+          />
 
           <ul className='flex flex-wrap gap-3'>
             {project.stack.map((tech) => (
