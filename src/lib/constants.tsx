@@ -26,24 +26,14 @@ type ProjectLink = {
   type: 'github' | 'live'
 }
 
-type ProjectHighlight = {
-  title: string
-  description: string
-}
-
-type ProjectChallenge = {
-  problem: string
-  solution: string
-}
-
 export type Project = {
   // Basic
   id: string
   title: string
   tagline: string
+  description: string
 
   // Media
-  thumbnail: string
   gifPreview: {
     mobile: string
     desktop: string
@@ -52,26 +42,10 @@ export type Project = {
 
   // Tech details
   stack: string[]
-  category?: string
 
   // Links
   detailsHref: Route
   links: ProjectLink[]
-
-  // Status
-  status: 'live' | 'in-progress' | 'archived'
-  year?: string
-  duration?: string
-
-  // Detailed
-  detailed?: {
-    overview: string
-    role?: string
-    team?: string
-    highlights: ProjectHighlight[]
-    challenges?: ProjectChallenge[]
-    outcomes?: string[]
-  }
 }
 
 export const projects: Project[] = [
@@ -80,15 +54,20 @@ export const projects: Project[] = [
     title: 'Z - Social Media',
     tagline:
       'A social media application inspired by X. Built solo, full-stack.',
-    thumbnail: '/images/z-img.webp',
+    description:
+      'Z is a full-stack social media platform built from scratch to explore modern web technologies and real-time communication patterns. The project focuses on delivering a smooth, responsive user experience with features like instant notifications, optimistic UI updates, and seamless content discovery.',
     gifPreview: {
       desktop: '/videos/z-demo-desktop.webm',
       mobile: '/videos/z-demo-mobile.webm',
     },
-    detailedImages: [''],
+    detailedImages: [
+      '/images/z-demo-desktop-1.png',
+      '/images/z-demo-desktop-2.png',
+      '/images/z-demo-desktop-3.png',
+      '/images/z-demo-desktop-4.png',
+    ],
     stack: ['Tanstack Router', 'TypeScript', 'Better Auth', 'Tanstack Query'],
-    category: 'Web Application',
-    detailsHref: '/',
+    detailsHref: '/work/z',
     links: [
       {
         label: 'Live',
@@ -97,133 +76,75 @@ export const projects: Project[] = [
       },
       {
         label: 'GitHub',
-        href: 'https://z-social-media.com',
+        href: 'https://github.com/levyprado/z-social-media',
         type: 'github',
       },
     ],
-    status: 'live',
-    year: '2024',
-    duration: '3 months',
-    detailed: {
-      overview: '',
-      role: 'Full-Stack Developer & Designer',
-      team: 'Solo Project',
-      highlights: [
-        {
-          title: 'Real-time Everything',
-          description: '',
-        },
-      ],
-      challenges: [
-        {
-          problem: '',
-          solution: '',
-        },
-      ],
-      outcomes: [''],
-    },
   },
   {
     id: 'benta925',
     title: 'Benta 925',
     tagline:
       'Ecommerce + management platform for a jewelry business. Built from scratch.',
-    thumbnail: '/images/benta925-img.webp',
+    description:
+      'Benta 925 is a custom-built e-commerce platform designed specifically for a jewelry business. The project required both a customer-facing storefront and a comprehensive admin dashboard for inventory management, order processing, and analytics.',
     gifPreview: {
       desktop: '/videos/benta925-demo-desktop.webm',
       mobile: '/videos/benta925-demo-mobile.webm',
     },
-    detailedImages: [''],
+    detailedImages: [
+      '/images/z-demo-desktop-1.png',
+      '/images/z-demo-desktop-2.png',
+      '/images/z-demo-desktop-3.png',
+      '/images/z-demo-desktop-4.png',
+    ],
     stack: ['Node.js', 'Express', 'TypeScript', 'React', 'Tanstack Router'],
-    category: 'Web Application',
-    detailsHref: '/',
+    detailsHref: '/work/benta925',
     links: [
       {
         label: 'Live',
-        href: 'https://z-social-media.com',
+        href: 'https://benta925.netlify.app',
         type: 'live',
       },
       {
         label: 'GitHub',
-        href: 'https://z-social-media.com',
+        href: 'https://github.com/levyprado/benta925',
         type: 'github',
       },
     ],
-    status: 'live',
-    year: '2024',
-    duration: '3 months',
-    detailed: {
-      overview: '',
-      role: 'Full-Stack Developer & Designer',
-      team: 'Solo Project',
-      highlights: [
-        {
-          title: 'Real-time Everything',
-          description: '',
-        },
-      ],
-      challenges: [
-        {
-          problem: '',
-          solution: '',
-        },
-      ],
-      outcomes: [''],
-    },
   },
   {
     id: 'bugless',
     title: 'Bugless',
     tagline: 'AI-powered code review agent. CLI tool + GitHub app integration.',
-    thumbnail: '/images/bugless-img.webp',
+    description:
+      'Bugless is an AI-powered development tool built during the Borderless Coding hackathon. It automates code review processes by analyzing pull requests, suggesting improvements, and identifying potential bugs. The tool is available both as a CLI and GitHub App for seamless integration into existing workflows.',
     gifPreview: {
       desktop: '/videos/bugless-demo-desktop.webm',
       mobile: '/videos/bugless-demo-mobile.webm',
     },
-    detailedImages: [''],
+    detailedImages: [
+      '/images/z-demo-desktop-1.png',
+      '/images/z-demo-desktop-2.png',
+      '/images/z-demo-desktop-3.png',
+      '/images/z-demo-desktop-4.png',
+    ],
     stack: [
-      '1ode.js',
+      'Node.js',
       'Express',
       'Gemini API',
       'TypeScript',
       'Next.js',
       'Motion',
     ],
-    category: 'Web Application',
-    detailsHref: '/',
+    detailsHref: '/work/bugless',
     links: [
       {
-        label: 'Live',
-        href: 'https://z-social-media.com',
-        type: 'live',
-      },
-      {
         label: 'GitHub',
-        href: 'https://z-social-media.com',
+        href: 'https://github.com/ProgramadoresSemPatria/HB03-2025_bugless',
         type: 'github',
       },
     ],
-    status: 'live',
-    year: '2024',
-    duration: '3 months',
-    detailed: {
-      overview: '',
-      role: 'Full-Stack Developer & Designer',
-      team: 'Solo Project',
-      highlights: [
-        {
-          title: 'Real-time Everything',
-          description: '',
-        },
-      ],
-      challenges: [
-        {
-          problem: '',
-          solution: '',
-        },
-      ],
-      outcomes: [''],
-    },
   },
 ]
 
