@@ -67,12 +67,12 @@ export default async function WorkPage({
           <div className='flex flex-wrap gap-3'>
             {project.links.map((link) => (
               <Button key={link.href} href='/'>
+                {link.label}
                 {link.type === 'github' ? (
                   <GithubLogoIcon size={16} weight='bold' />
                 ) : (
                   <ArrowSquareOutIcon size={16} weight='bold' />
                 )}
-                {link.label}
               </Button>
             ))}
           </div>
@@ -89,8 +89,8 @@ export default async function WorkPage({
                 >
                   <Image
                     src={image}
-                    width={400}
-                    height={225}
+                    width={1126}
+                    height={704}
                     alt={`${project.title} screenshot ${index + 1}`}
                     className='size-full object-cover'
                   />
