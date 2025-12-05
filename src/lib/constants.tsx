@@ -71,7 +71,7 @@ export const projects: Project[] = [
     links: [
       {
         label: 'Live',
-        href: 'https://z-social-media.com',
+        href: 'https://z-social-media-production.up.railway.app/',
         type: 'live',
       },
       {
