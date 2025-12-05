@@ -2,7 +2,7 @@ import Container from '@/components/layout/container'
 import AnimatedSection from '@/components/ui/animated-section'
 import BackButton from '@/components/ui/back-button'
 import Badge from '@/components/ui/badge'
-import Button from '@/components/ui/button'
+import { ExternalButton } from '@/components/ui/button'
 import Heading from '@/components/ui/heading'
 import Section from '@/components/ui/section'
 import SectionDescription from '@/components/ui/section-description'
@@ -66,14 +66,14 @@ export default async function WorkPage({
 
           <div className='flex flex-wrap gap-3'>
             {project.links.map((link) => (
-              <Button key={link.href} href='/'>
+              <ExternalButton key={link.href} href={link.href}>
                 {link.label}
                 {link.type === 'github' ? (
                   <GithubLogoIcon size={16} weight='bold' />
                 ) : (
                   <ArrowSquareOutIcon size={16} weight='bold' />
                 )}
-              </Button>
+              </ExternalButton>
             ))}
           </div>
         </Section>
