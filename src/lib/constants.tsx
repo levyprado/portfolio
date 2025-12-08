@@ -44,7 +44,7 @@ export type Project = {
   stack: string[]
 
   // Links
-  detailsHref: Route
+  detailsHref: string
   links: ProjectLink[]
 }
 
