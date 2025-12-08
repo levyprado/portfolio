@@ -44,7 +44,7 @@ export type Project = {
   stack: string[]
 
   // Links
-  detailsHref: string
+  detailsHref: Route
   links: ProjectLink[]
 }
 
@@ -77,7 +77,7 @@ export const projects: Project[] = [
       'Drizzle',
       'Zod',
     ],
-    detailsHref: '/work/z',
+    detailsHref: '/work/z' as Route,
     links: [
       {
         label: 'Live',
@@ -116,7 +116,7 @@ export const projects: Project[] = [
       'Postgres',
       'Prisma',
     ],
-    detailsHref: '/work/benta925',
+    detailsHref: '/work/benta925' as Route,
     links: [
       {
         label: 'Live',
@@ -155,7 +155,7 @@ export const projects: Project[] = [
       'Gemini API',
       'Postgres',
     ],
-    detailsHref: '/work/bugless',
+    detailsHref: '/work/bugless' as Route,
     links: [
       {
         label: 'GitHub',
