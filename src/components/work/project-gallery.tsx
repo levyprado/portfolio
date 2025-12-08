@@ -4,7 +4,7 @@ import AnimatedSection from '@/components/ui/animated-section'
 import SectionTitle from '@/components/ui/section-title'
 import { Project } from '@/lib/constants'
 import { Dialog } from '@base-ui-components/react/dialog'
-import { CornersOutIcon } from '@phosphor-icons/react/dist/ssr'
+import { CornersOutIcon, XIcon } from '@phosphor-icons/react/dist/ssr'
 import Image from 'next/image'
 import { useState } from 'react'
 
@@ -56,15 +56,18 @@ export default function ProjectGallery({ project }: ProjectGalleryProps) {
       <Dialog.Root onOpenChange={setDialogOpen} open={dialogOpen}>
         <Dialog.Portal>
           <Dialog.Backdrop className='fixed inset-0 min-h-dvh bg-black/32 backdrop-blur-xs transition-all duration-250 ease-out data-ending-style:opacity-0 data-starting-style:opacity-0 supports-[-webkit-touch-callout:none]:absolute' />
-          <Dialog.Popup className='fixed top-1/2 left-1/2 w-full max-w-[650px] -translate-1/2 transition-all duration-250 ease-out data-ending-style:scale-90 data-ending-style:opacity-0 data-starting-style:scale-90 data-starting-style:opacity-0'>
+          <Dialog.Popup className='fixed top-1/2 left-1/2 w-full max-w-[650px] -translate-1/2 px-4 transition-all duration-250 ease-out data-ending-style:scale-90 data-ending-style:opacity-0 data-starting-style:scale-90 data-starting-style:opacity-0 md:px-0'>
             <div className='relative aspect-video w-full overflow-hidden rounded-xl outline-none'>
               <Image
                 src={selectedImage}
                 width={1126}
                 height={704}
-                alt=''
+                alt='Selected project screenshot'
                 className='size-full object-cover outline-none'
               />
+              <Dialog.Close className='absolute end-3 top-3 inline-flex size-9 cursor-pointer items-center justify-center rounded-full bg-black/30 text-white backdrop-blur-sm'>
+                <XIcon size={20} weight='bold' />
+              </Dialog.Close>
             </div>
           </Dialog.Popup>
         </Dialog.Portal>
