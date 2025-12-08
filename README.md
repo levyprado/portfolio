@@ -1,36 +1,210 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Levy Prado - Portfolio
 
-## Getting Started
+**Live Demo:** [https://portfolio-kappa-wheat-37.vercel.app/](https://portfolio-kappa-wheat-37.vercel.app/)
 
-First, run the development server:
+A modern, responsive portfolio website showcasing full-stack development projects. Built with Next.js 16, featuring clean design, smooth animations, and a focus on user experience.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+https://github.com/user-attachments/assets/6e421377-c95c-4210-8121-4ea32fb07524
+
+## 🚀 Features
+
+- **Responsive Design**: Optimized for all devices with mobile-first approach
+- **Dark/Light Mode**: Automatic theme switching based on system preferences
+- **Smooth Animations**: Scroll-triggered animations and hover effects
+- **Video Previews**: Auto-playing project demos with separate mobile/desktop versions
+- **Interactive Gallery**: Clickable image galleries with modal views
+- **Type-Safe**: Full TypeScript implementation with typed routes
+- **Performance Optimized**: React Compiler, optimized imports, and static generation
+
+## 🛠️ Tech Stack
+
+### Frontend
+
+- **Next.js 16** - React framework with App Router
+- **React 19** - UI library
+- **TypeScript** - Type safety
+- **Tailwind CSS 4** - Utility-first CSS framework
+- **@phosphor-icons/react** - Icon library
+- **@base-ui-components/react** - Dialog component
+
+### Development Tools
+
+- **Bun** - Fast JavaScript runtime and package manager
+- **ESLint** - Code linting
+- **Prettier** - Code formatting
+- **React Compiler** - Automatic React optimizations
+
+## 📁 Project Structure
+
+```
+portfolio/
+├── src/
+│   ├── app/                    # Next.js App Router pages
+│   │   ├── about/             # About page
+│   │   ├── contact/           # Contact page
+│   │   ├── work/[id]/         # Dynamic project pages
+│   │   ├── globals.css        # Global styles
+│   │   ├── layout.tsx         # Root layout
+│   │   └── page.tsx           # Home page
+│   ├── components/            # Reusable components
+│   │   ├── about/            # About page components
+│   │   ├── contact/          # Contact components
+│   │   ├── home/             # Home page components
+│   │   ├── layout/           # Layout components
+│   │   ├── ui/               # UI components
+│   │   └── work/             # Project detail components
+│   └── lib/                  # Utilities and constants
+│       ├── constants.tsx     # Project data and configuration
+│       └── utils.ts          # Utility functions
+├── public/                   # Static assets
+│   └── projects/            # Project media files
+└── package.json             # Dependencies and scripts
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Customization
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+### Adding New Projects
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Add project assets** to `public/projects/`
+   ```json
+   public/projects/your-project/
+   ├── videos/
+   │   ├── desktop.webm
+   │   └── mobile.webm
+   └── images/
+       ├── screenshot-1.png
+       ├── screenshot-2.png
+       ├── screenshot-3.png
+       └── screenshot-4.png
+   ```
+2. **Update project data** in `src/lib/constants.tsx`
+   ```typescript
+   {
+     id: 'new-project',
+     title: 'New Project',
+     tagline: 'Project description',
+     description: 'Detailed project description...',
+     gifPreview: {
+       desktop: '/projects/new-project/videos/desktop.webm',
+       mobile: '/projects/new-project/videos/mobile.webm',
+     },
+     detailedImages: [
+       '/projects/new-project/images/screenshot-1.png',
+       // ... more images
+     ],
+     stack: ['Technology 1', 'Technology 2'],
+     detailsHref: '/work/new-project' as Route,
+     links: [
+       { label: 'Live', href: 'https://...', type: 'live' },
+       { label: 'GitHub', href: 'https://...', type: 'github' },
+     ],
+   }
+   ```
 
-## Learn More
+### Updating Personal Information
 
-To learn more about Next.js, take a look at the following resources:
+- **Name and title**: Update in `src/components/layout/header.tsx`
+- **Social links**: Modify the `socials` array in `src/lib/constants.tsx`
+- **Tech stack**: Update the `techStack` array in `src/lib/constants.tsx`
+- **About content**: Edit components in `src/components/about/`
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+### Styling
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+- **Colors**: Modify CSS variables in `src/app/globals.css`
+- **Fonts**: Update font imports in `src/app/layout.tsx`
+- **Animations**: Adjust keyframes and transitions in `src/app/globals.css`
 
-## Deploy on Vercel
+## 🏃 Getting Started
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Prerequisites
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Node.js** 18+ or **Bun** (recommended)
+- **Git**
+
+### Installation
+
+1. **Clone the repository**
+
+   ```bash
+   git clone https://github.com/levyprado/portfolio.git
+   cd portfolio
+   ```
+
+2. **Install dependencies**
+
+   ```bash
+   # Using Bun (recommended)
+   bun install
+
+   # Or using npm
+   npm install
+
+   # Or using yarn
+   yarn install
+   ```
+
+3. **Run the development server**
+
+   ```bash
+   # Using Bun
+   bun dev
+
+   # Or using npm
+   npm run dev
+
+   # Or using yarn
+   yarn dev
+   ```
+
+4. **Open your browser**
+
+   Navigate to [http://localhost:3000](http://localhost:3000) to see the portfolio.
+
+## 📜 Available Scripts
+
+- `dev` - Start the development server
+- `build` - Build the project for production
+- `start` - Start the production server
+- `lint` - Run ESLint for code linting
+
+## 🚀 Deployment
+
+### Vercel (Recommended)
+
+1. **Connect your repository** to Vercel
+2. **Deploy automatically** - Vercel will detect Next.js and configure it automatically
+3. **Custom domain** (optional) - Add your custom domain in Vercel settings
+
+### Other Platforms
+
+The project can be deployed to any platform supporting Node.js:
+
+- **Netlify**
+- **Railway**
+- **Render**
+- **AWS Amplify**
+
+Build command: `npm run build` or `bun run build`
+Output directory: `.next`
+
+## 🤝 Contributing
+
+While this is a personal portfolio, feel free to:
+
+1. **Report bugs** by opening an issue
+2. **Suggest improvements** via pull requests
+3. **Share ideas** for new features
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+## 📞 Contact
+
+**Levy Prado**
+
+- **Email**: levyprado28@gmail.com
+- **LinkedIn**: [levy-prado](https://www.linkedin.com/in/levy-prado/)
+- **GitHub**: [@levyprado](https://github.com/levyprado)
+
+---
