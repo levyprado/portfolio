@@ -55,7 +55,7 @@ export const projects: Project[] = [
     tagline:
       'A social media application inspired by X. Built solo, full-stack.',
     description:
-      'Z is a full-stack social media platform built from scratch to explore modern web technologies and real-time communication patterns. The project focuses on delivering a smooth, responsive user experience with features like instant notifications, optimistic UI updates, and seamless content discovery.',
+      'Z is a full-stack social media platform replicating core X functionality with modern web technologies. Built with Bun, Hono, and React, it features secure authentication via Better Auth (email/password and GitHub OAuth), real-time social interactions including posts, likes, and nested reply threads, and a robust follow system. The platform offers a dual-feed experience (All/Following), infinite scroll, and responsive design across all devices.',
     gifPreview: {
       desktop: '/projects/z/videos/desktop.webm',
       mobile: '/projects/z/videos/mobile.webm',
@@ -66,7 +66,17 @@ export const projects: Project[] = [
       '/projects/z/images/screenshot-3.png',
       '/projects/z/images/screenshot-4.png',
     ],
-    stack: ['Tanstack Router', 'TypeScript', 'Better Auth', 'Tanstack Query'],
+    stack: [
+      'TypeScript',
+      'React',
+      'Tanstack Router',
+      'Tanstack Query',
+      'Hono',
+      'Postgres',
+      'Better Auth',
+      'Drizzle',
+      'Zod',
+    ],
     detailsHref: '/work/z',
     links: [
       {
@@ -84,10 +94,9 @@ export const projects: Project[] = [
   {
     id: 'benta925',
     title: 'Benta 925',
-    tagline:
-      'Ecommerce + management platform for a jewelry business. Built from scratch.',
+    tagline: 'Modern e-commerce for local jewelry business, simplified.',
     description:
-      'Benta 925 is a custom-built e-commerce platform designed specifically for a jewelry business. The project required both a customer-facing storefront and a comprehensive admin dashboard for inventory management, order processing, and analytics.',
+      'Benta 925 is a full-stack e-commerce platform built for a Brazilian silver jewelry business. It features a modern product catalog with WhatsApp-based checkout that sends pre-filled order details directly to the shop owner. The application includes a secure admin panel for managing products, categories, options, and tracking sales manually through a dedicated ledger, providing a practical solution tailored to small business needs.',
     gifPreview: {
       desktop: '/projects/benta925/videos/desktop.webm',
       mobile: '/projects/benta925/videos/mobile.webm',
@@ -98,7 +107,15 @@ export const projects: Project[] = [
       '/projects/benta925/images/screenshot-3.png',
       '/projects/benta925/images/screenshot-4.png',
     ],
-    stack: ['Node.js', 'Express', 'TypeScript', 'React', 'Tanstack Router'],
+    stack: [
+      'React',
+      'TypeScript',
+      'Tanstack Router',
+      'Node.js',
+      'Express',
+      'Postgres',
+      'Prisma',
+    ],
     detailsHref: '/work/benta925',
     links: [
       {
@@ -118,7 +135,7 @@ export const projects: Project[] = [
     title: 'Bugless',
     tagline: 'AI-powered code review agent. CLI tool + GitHub app integration.',
     description:
-      'Bugless is an AI-powered development tool built during the Borderless Coding hackathon. It automates code review processes by analyzing pull requests, suggesting improvements, and identifying potential bugs. The tool is available both as a CLI and GitHub App for seamless integration into existing workflows.',
+      'Bugless is an AI-powered code review tool built during a week-long hackathon with the Borderless Coding mentorship program. It provides instant feedback on bugs, security vulnerabilities, and performance issues through a CLI tool for local reviews and a GitHub App for automatic PR analysis. It features customizable presets, real-time streaming, and project-specific context.',
     gifPreview: {
       desktop: '/projects/bugless/videos/desktop.webm',
       mobile: '/projects/bugless/videos/mobile.webm',
@@ -130,12 +147,13 @@ export const projects: Project[] = [
       '/projects/bugless/images/screenshot-4.png',
     ],
     stack: [
+      'Next.js',
+      'Framer Motion',
       'Node.js',
       'Express',
-      'Gemini API',
       'TypeScript',
-      'Next.js',
-      'Motion',
+      'Gemini API',
+      'Postgres',
     ],
     detailsHref: '/work/bugless',
     links: [
