@@ -19,7 +19,6 @@ export default function Header() {
           </ul>
         </nav>
       </div>
-      <div className='hidden size-22 shrink-0 rounded-full bg-accent xs:block'></div>
     </header>
   )
 }
