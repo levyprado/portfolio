@@ -1,6 +1,6 @@
 # Levy Prado - Portfolio
 
-**Live Demo:** [https://portfolio-kappa-wheat-37.vercel.app/](https://portfolio-kappa-wheat-37.vercel.app/)
+**Live Demo:** [https://levyprado.dev](https://levyprado.dev)
 
 A modern, responsive portfolio website showcasing full-stack development projects. Built with Next.js 16, featuring clean design, smooth animations, and a focus on user experience.
 
