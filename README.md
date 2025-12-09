@@ -66,7 +66,7 @@ portfolio/
 ### Adding New Projects
 
 1. **Add project assets** to `public/projects/`
-   ```json
+   ```
    public/projects/your-project/
    ├── videos/
    │   ├── desktop.webm
