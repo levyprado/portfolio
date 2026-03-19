@@ -1,5 +1,8 @@
 import type { Route } from 'next'
 
+export const OPEN_TO_WORK = false
+export const BASE_URL = 'https://levyprado.dev'
+
 export type NavLink = {
   href: Route
   label: string

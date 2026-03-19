@@ -1,5 +1,6 @@
 import AnimatedSection from '@/components/ui/animated-section'
 import Button, { ExternalButton } from '@/components/ui/button'
+import { OPEN_TO_WORK } from '@/lib/constants'
 import { DownloadSimpleIcon } from '@phosphor-icons/react/dist/ssr'
 import SectionDescription from '../ui/section-description'
 import SectionTitle from '../ui/section-title'
@@ -21,9 +22,11 @@ export default function CollaborationSection() {
         <Button href='/contact'>Get in touch</Button>
       </div>
 
-      <span className='font-serif'>
-        P.S. Currently available for remote full-time work.
-      </span>
+      {OPEN_TO_WORK && (
+        <span className='font-serif'>
+          P.S. Currently available for remote full-time work.
+        </span>
+      )}
     </AnimatedSection>
   )
 }
