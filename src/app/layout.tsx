@@ -1,4 +1,5 @@
 import Footer from '@/components/layout/footer'
+import { BASE_URL } from '@/lib/constants'
 import type { Metadata } from 'next'
 import { Inter_Tight, Ovo } from 'next/font/google'
 import './globals.css'
@@ -15,8 +16,68 @@ const ovo = Ovo({
 })
 
 export const metadata: Metadata = {
-  title: 'Levy Prado',
-  description: 'Full-Stack developer',
+  metadataBase: new URL(BASE_URL),
+  title: {
+    default: 'Levy Prado — Full-Stack Developer',
+    template: '%s | Levy Prado',
+  },
+  description:
+    'Full-stack developer building complete, production-ready products from scratch. Specializing in React, Next.js, Node.js, and TypeScript.',
+  keywords: [
+    'full-stack developer',
+    'React developer',
+    'Next.js developer',
+    'TypeScript',
+    'Node.js',
+    'Brazilian developer',
+    'remote developer',
+    'portfolio',
+  ],
+  authors: [{ name: 'Levy Prado', url: BASE_URL }],
+  creator: 'Levy Prado',
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: BASE_URL,
+    siteName: 'Levy Prado',
+    title: 'Levy Prado — Full-Stack Developer',
+    description:
+      'Full-stack developer building complete, production-ready products from scratch.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Levy Prado — Full-Stack Developer',
+    description:
+      'Full-stack developer building complete, production-ready products from scratch.',
+    creator: '@levypradoo',
+  },
+  icons: {
+    icon: [
+      { url: '/favicon-16x16.png', sizes: '16x16', type: 'image/png' },
+      { url: '/favicon-32x32.png', sizes: '32x32', type: 'image/png' },
+      { url: '/favicon.ico' },
+    ],
+    apple: '/apple-touch-icon.png',
+    other: [
+      {
+        rel: 'manifest',
+        url: '/site.webmanifest',
+      },
+    ],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      'max-image-preview': 'large',
+      'max-snippet': -1,
+    },
+  },
+  alternates: {
+    canonical: BASE_URL,
+  },
 }
 
 export default function RootLayout({
@@ -29,6 +90,30 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${ovo.variable} flex min-h-dvh flex-col antialiased`}
       >
+        <script
+          type='application/ld+json'
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@type': 'Person',
+              name: 'Levy Prado',
+              url: 'https://levyprado.dev',
+              jobTitle: 'Full-Stack Developer',
+              sameAs: [
+                'https://github.com/levyprado',
+                'https://www.linkedin.com/in/levy-prado/',
+              ],
+              knowsAbout: [
+                'TypeScript',
+                'React',
+                'Next.js',
+                'Node.js',
+                'PostgreSQL',
+                'Full-Stack Development',
+              ],
+            }),
+          }}
+        />
         {children}
         <Footer />
       </body>
