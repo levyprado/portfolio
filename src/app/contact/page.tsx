@@ -5,6 +5,16 @@ import Heading from '@/components/ui/heading'
 import Section from '@/components/ui/section'
 import SectionTitle from '@/components/ui/section-title'
 import { socials } from '@/lib/constants'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'Contact',
+  description:
+    'Get in touch with Levy Prado — available via email, LinkedIn, and GitHub.',
+  alternates: {
+    canonical: 'https://levyprado.dev/contact',
+  },
+}
 
 export default function ContactPage() {
   return (

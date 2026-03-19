@@ -4,6 +4,16 @@ import TechStackSection from '@/components/about/tech-stack-section'
 import Container from '@/components/layout/container'
 import BackButton from '@/components/ui/back-button'
 import Heading from '@/components/ui/heading'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = {
+  title: 'About',
+  description:
+    'No degree, no bootcamp — just two years of shipping real full-stack products.',
+  alternates: {
+    canonical: 'https://levyprado.dev/about',
+  },
+}
 
 export default function AboutPage() {
   return (
