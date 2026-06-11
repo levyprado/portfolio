@@ -1,7 +1,6 @@
 import AnimatedSection from '@/components/ui/animated-section'
-import Button, { ExternalButton } from '@/components/ui/button'
+import Button from '@/components/ui/button'
 import { OPEN_TO_WORK } from '@/lib/constants'
-import { DownloadSimpleIcon } from '@phosphor-icons/react/dist/ssr'
 import SectionDescription from '../ui/section-description'
 import SectionTitle from '../ui/section-title'
 
@@ -15,10 +14,10 @@ export default function CollaborationSection() {
       </SectionDescription>
 
       <div className='flex flex-col gap-4 md:flex-row'>
-        <ExternalButton href='/resume_en.pdf' download='levyprado-resume'>
+        {/* <ExternalButton href='/resume_en.pdf' download='levyprado-resume'>
           Download résumé
           <DownloadSimpleIcon size={20} weight='regular' />
-        </ExternalButton>
+        </ExternalButton> */}
         <Button href='/contact'>Get in touch</Button>
       </div>
 
