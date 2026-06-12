@@ -9,8 +9,7 @@ export default function CollaborationSection() {
     <AnimatedSection>
       <SectionTitle>Let&apos;s build something great together</SectionTitle>
       <SectionDescription>
-        Fluent in Portuguese and English, -03 timezone, and usually coding while
-        the world sleeps.
+        Fluent in Portuguese and English, -04 timezone.
       </SectionDescription>
 
       <div className='flex flex-col gap-4 md:flex-row'>
