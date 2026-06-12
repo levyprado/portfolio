@@ -201,6 +201,11 @@ export const projects: Project[] = [
     detailsHref: '/work/bugless' as Route,
     links: [
       {
+        label: 'Live',
+        href: 'https://bugless-psi.vercel.app/',
+        type: 'live',
+      },
+      {
         label: 'GitHub',
         href: 'https://github.com/ProgramadoresSemPatria/HB03-2025_bugless',
         type: 'github',
