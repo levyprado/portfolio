@@ -95,6 +95,46 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: 'socratic',
+    title: 'Socratic dev',
+    tagline:
+      'An AI tutor that never gives you the answer. It questions you until you find it.',
+    description:
+      'Socratic dev is a Socratic programming tutor. Instead of generating solutions, the AI asks questions and nudges learners toward the answer themselves, across two tracks: live coding challenges in a Monaco editor with hidden tests running in an isolated sandbox, and system design challenges on an Excalidraw canvas, where Claude analyzes the architecture diagram via vision and interrogates every decision. Built with Claude Code as the primary development tool, on Next.js 16 with Server Actions and Supabase for auth and data.',
+    gifPreview: {
+      desktop: '/projects/socratic/videos/desktop.webm',
+      mobile: '/projects/socratic/videos/mobile.webm',
+    },
+    detailedImages: [
+      '/projects/socratic/images/screenshot-1.png',
+      '/projects/socratic/images/screenshot-2.png',
+      '/projects/socratic/images/screenshot-3.png',
+      '/projects/socratic/images/screenshot-4.png',
+    ],
+    stack: [
+      'Next.js',
+      'React',
+      'TypeScript',
+      'Tailwind CSS',
+      'Supabase',
+      'Claude API',
+      'Claude Code',
+    ],
+    detailsHref: '/work/socratic' as Route,
+    links: [
+      {
+        label: 'Live',
+        href: 'https://hb-01-2026-socratic-dev.vercel.app/',
+        type: 'live',
+      },
+      {
+        label: 'GitHub',
+        href: 'https://github.com/ProgramadoresSemPatria/HB01-2026_socratic-dev',
+        type: 'github',
+      },
+    ],
+  },
+  {
     id: 'benta925',
     title: 'Benta 925',
     tagline: 'Modern e-commerce for local jewelry business, simplified.',
