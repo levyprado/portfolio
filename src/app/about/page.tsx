@@ -9,7 +9,7 @@ import type { Metadata } from 'next'
 export const metadata: Metadata = {
   title: 'About',
   description:
-    'No degree, no bootcamp — just two years of shipping real full-stack products.',
+    'No degree, no bootcamp. Just shipping real full-stack products.',
   alternates: {
     canonical: 'https://levyprado.dev/about',
   },
@@ -23,7 +23,7 @@ export default function AboutPage() {
       </header>
 
       <Heading>
-        No degree, no bootcamp. Just two years of shipping real products.
+        No degree, no bootcamp. Just shipping real full-stack products.
       </Heading>
 
       <main className='flex flex-col gap-16'>
