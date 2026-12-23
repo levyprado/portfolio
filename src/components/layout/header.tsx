@@ -7,7 +7,7 @@ export default function Header() {
       <div className='flex flex-col justify-between gap-3.5'>
         <div className='flex flex-col'>
           <span className='text-xl font-medium md:text-2xl'>Levy Prado</span>
-          <span className='font-serif md:text-lg'>Full-Stack Developer</span>
+          <span className='font-serif md:text-lg'>Full-Stack AI Engineer</span>
         </div>
         <nav>
           <ul className='flex items-center gap-6 font-serif text-accent'>

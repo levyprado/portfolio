@@ -18,12 +18,16 @@ const ovo = Ovo({
 export const metadata: Metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: 'Levy Prado — Full-Stack Developer',
+    default: 'Levy Prado — Full-Stack AI Engineer',
     template: '%s | Levy Prado',
   },
   description:
-    'Full-stack developer building complete, production-ready products from scratch. Specializing in React, Next.js, Node.js, and TypeScript.',
+    'Full-stack AI engineer building production web apps, AI agents, and automation with TypeScript, React, Node.js, and Python.',
   keywords: [
+    'full-stack AI engineer',
+    'AI automation engineer',
+    'agentic development',
+    'Claude Code',
     'full-stack developer',
     'React developer',
     'Next.js developer',
@@ -40,15 +44,15 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: BASE_URL,
     siteName: 'Levy Prado',
-    title: 'Levy Prado — Full-Stack Developer',
+    title: 'Levy Prado — Full-Stack AI Engineer',
     description:
-      'Full-stack developer building complete, production-ready products from scratch.',
+      'Full-stack AI engineer building production web apps, AI agents, and automation.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Levy Prado — Full-Stack Developer',
+    title: 'Levy Prado — Full-Stack AI Engineer',
     description:
-      'Full-stack developer building complete, production-ready products from scratch.',
+      'Full-stack AI engineer building production web apps, AI agents, and automation.',
     creator: '@levypradoo',
   },
   icons: {
@@ -98,7 +102,7 @@ export default function RootLayout({
               '@type': 'Person',
               name: 'Levy Prado',
               url: 'https://levyprado.dev',
-              jobTitle: 'Full-Stack Developer',
+              jobTitle: 'Full-Stack AI Engineer',
               sameAs: [
                 'https://github.com/levyprado',
                 'https://www.linkedin.com/in/levy-prado/',
@@ -109,6 +113,8 @@ export default function RootLayout({
                 'Next.js',
                 'Node.js',
                 'PostgreSQL',
+                'AI Agents',
+                'Workflow Automation',
                 'Full-Stack Development',
               ],
             }),

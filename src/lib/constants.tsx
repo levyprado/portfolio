@@ -83,11 +83,6 @@ export const projects: Project[] = [
     detailsHref: '/work/z' as Route,
     links: [
       {
-        label: 'Live',
-        href: 'https://z-social-media-production.up.railway.app/',
-        type: 'live',
-      },
-      {
         label: 'GitHub',
         href: 'https://github.com/levyprado/z-social-media',
         type: 'github',
@@ -124,7 +119,7 @@ export const projects: Project[] = [
     links: [
       {
         label: 'Live',
-        href: 'https://hb-01-2026-socratic-dev.vercel.app/',
+        href: 'https://labs.borderlesscoding.com/socratic-dev',
         type: 'live',
       },
       {
@@ -178,7 +173,7 @@ export const projects: Project[] = [
     title: 'Bugless',
     tagline: 'AI-powered code review agent. CLI tool + GitHub app integration.',
     description:
-      'Bugless is an AI-powered code review tool built during a week-long hackathon with the Borderless Coding mentorship program. It provides instant feedback on bugs, security vulnerabilities, and performance issues through a CLI tool for local reviews and a GitHub App for automatic PR analysis. It features customizable presets, real-time streaming, and project-specific context.',
+      'Bugless is an AI-powered code review tool built during a 10-day hackathon with the Borderless Coding mentorship program. It provides instant feedback on bugs, security vulnerabilities, and performance issues through a CLI tool for local reviews and a GitHub App for automatic PR analysis. It features customizable presets, real-time streaming, and project-specific context. I built the web frontend in a five-person team that took second place.',
     gifPreview: {
       desktop: '/projects/bugless/videos/desktop.webm',
       mobile: '/projects/bugless/videos/mobile.webm',
@@ -220,7 +215,11 @@ export const techStack = [
   'Next.js',
   'Claude API',
   'OpenAI API',
+  'Gemini API',
   'Claude Code',
+  'MCP',
+  'n8n',
+  'TanStack Start',
   'TanStack Query',
   'TanStack Router',
   'Tailwind CSS',
@@ -234,11 +233,12 @@ export const techStack = [
   'Drizzle',
   'Prisma',
   'Supabase',
-  'n8n',
   'Express',
   'MySQL',
   'Motion',
   'Python',
+  'Vitest',
+  'Playwright',
 ]
 
 export type Social = {

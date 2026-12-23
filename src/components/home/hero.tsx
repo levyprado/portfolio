@@ -5,7 +5,7 @@ export default function Hero() {
   return (
     <Section className='items-start'>
       <Heading highlight='Complete and production-ready.'>
-        I build full-stack products from scratch.
+        I build full-stack products and the AI agents inside them.
       </Heading>
     </Section>
   )
